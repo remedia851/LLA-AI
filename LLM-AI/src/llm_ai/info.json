@@ -1,0 +1,9 @@
+{
+	"name": "llm_ai",
+	"intro": "用 OpenAI 兼容接口让大模型接管 AI 玩家决策：出牌、选牌、目标、响应、按钮与是非判断。启用后在 选项 → LLM对战（或 扩展 → LLM对战 AI）配置 API。",
+	"author": "YG",
+	"diskURL": "",
+	"forumURL": "",
+	"version": "1.2.0",
+	"translation": "LLM对战 AI"
+}
